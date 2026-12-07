@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/compare/v1.0.4...v1.0.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* describe an unpublished third-party integration by role ([#90](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/issues/90)) ([8d96cff](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/commit/8d96cffbe2710f1b1f231ae2eaa4b9e176d2b1ae))
+
 ## [1.0.4](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/compare/v1.0.3...v1.0.4) (2026-11-10)
 
 
