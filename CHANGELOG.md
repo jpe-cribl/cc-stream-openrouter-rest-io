@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/compare/v1.0.5...v1.0.6) (2026-12-20)
+
+
+### Bug Fixes
+
+* **routes:** add terminal default catch-all route ([#94](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/issues/94)) ([ad3f009](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/commit/ad3f00984f26accd22c7c6798e9bd4bf49ebbe5e))
+
 ## [1.0.5](https://github.com/jpe-cribl/cc-stream-openrouter-rest-io/compare/v1.0.4...v1.0.5) (2026-12-07)
 
 
